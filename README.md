@@ -1,2 +1,2 @@
 ## I Think I Know These
-<img src="https://skillicons.dev/icons?i=cpp,python,php,laravel,js,vue,nuxt&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,python,js,php,laravel,react,next,vue,nuxt&theme=dark" />
